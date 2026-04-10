@@ -1,0 +1,32 @@
+{
+  "name": "front-sms-import-3cx",
+  "version": "1.0.0",
+  "type": "module",
+  "description": "Migrate SMS history from a 3CX phone system backup into a Front inbox",
+  "license": "MIT",
+  "author": "Adam Moussa",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/amoussa1229/front-sms-import-3cx.git"
+  },
+  "keywords": [
+    "3cx",
+    "front",
+    "frontapp",
+    "sms",
+    "migration",
+    "import"
+  ],
+  "bin": {
+    "front-sms-import-3cx": "migrate.mjs"
+  },
+  "files": [
+    "migrate.mjs"
+  ],
+  "engines": {
+    "node": ">=18.0.0"
+  },
+  "dependencies": {
+    "csv-parse": "^5.6.0"
+  }
+}
